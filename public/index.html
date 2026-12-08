@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>多人 3D 島嶼與摩天輪連線遊戲</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 載入專案內建 mp.js（不修改 mp.js） -->
+  <script src="mp.js"></script>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0f172a;
+      font-family: sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // 全班共用多人連線伺服器網址
+    const SERVER_URL = 'https://cfchen58.synology.me:3443';
+  </script>
+  <script src="sketch.js"></script>
+</body>
+</html>
