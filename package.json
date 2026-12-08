@@ -1,0 +1,13 @@
+{
+  "name": "multiplayer-quiz-game-server",
+  "version": "1.0.0",
+  "description": "Multiplayer game server using Express and Socket.io without database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "socket.io": "^4.8.1"
+  }
+}
